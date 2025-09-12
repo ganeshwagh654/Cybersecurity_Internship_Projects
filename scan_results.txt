@@ -1,0 +1,237 @@
+
+Scanning: http://testphp.vulnweb.com/
+Forms found: 1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/login.php
+Forms found: 2
+[-] Not reflected: http://testphp.vulnweb.com/userinfo.php Payload: ' OR '1'='1
+[-] Not reflected: http://testphp.vulnweb.com/userinfo.php Payload: <script>alert(1)</script>
+[-] Not reflected: http://testphp.vulnweb.com/userinfo.php Payload: ../../etc/passwd
+[-] Not reflected: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[-] Not reflected: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[-] Not reflected: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/AJAX/index.php
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/userinfo.php
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/hpp/
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/artists.php
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/Mod_Rewrite_Shop/
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/index.php
+Forms found: 1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/guestbook.php
+Forms found: 2
+[-] Not reflected: http://testphp.vulnweb.com/guestbook.php Payload: ' OR '1'='1
+[-] Not reflected: http://testphp.vulnweb.com/guestbook.php Payload: <script>alert(1)</script>
+[-] Not reflected: http://testphp.vulnweb.com/guestbook.php Payload: ../../etc/passwd
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/privacy.php
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/disclaimer.php
+Forms found: 1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/cart.php
+Forms found: 1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/categories.php
+Forms found: 1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/hpp/?pp=12
+Forms found: 1
+[-] Not reflected: http://testphp.vulnweb.com/hpp/params.php?p=valid&pp=12 Payload: ' OR '1'='1
+[-] Not reflected: http://testphp.vulnweb.com/hpp/params.php?p=valid&pp=12 Payload: <script>alert(1)</script>
+[-] Not reflected: http://testphp.vulnweb.com/hpp/params.php?p=valid&pp=12 Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/logout.php
+Forms found: 1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/listproducts.php?cat=2
+Forms found: 1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/listproducts.php?cat=4
+Forms found: 1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/listproducts.php?cat=3
+Forms found: 1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/listproducts.php?cat=1
+Forms found: 1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/hpp/params.php?p=valid&pp=12
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/Mod_Rewrite_Shop/BuyProduct-1/
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/Mod_Rewrite_Shop/RateProduct-1.html
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/Mod_Rewrite_Shop/BuyProduct-3/
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/Mod_Rewrite_Shop/RateProduct-3.html
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/Mod_Rewrite_Shop/RateProduct-2.html
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/Mod_Rewrite_Shop/BuyProduct-2/
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/product.php?pic=6
+Forms found: 2
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: ' OR '1'='1
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: <script>alert(1)</script>
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: ../../etc/passwd
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/showimage.php?file=./pictures/6.jpg
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/artists.php?artist=1
+Forms found: 1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/product.php?pic=1
+Forms found: 2
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: ' OR '1'='1
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: <script>alert(1)</script>
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: ../../etc/passwd
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/showimage.php?file=./pictures/2.jpg
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/product.php?pic=7
+Forms found: 2
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: ' OR '1'='1
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: <script>alert(1)</script>
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: ../../etc/passwd
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/showimage.php?file=./pictures/3.jpg
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/artists.php?artist=2
+Forms found: 1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/product.php?pic=3
+Forms found: 2
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: ' OR '1'='1
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: <script>alert(1)</script>
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: ../../etc/passwd
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/product.php?pic=2
+Forms found: 2
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: ' OR '1'='1
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: <script>alert(1)</script>
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: ../../etc/passwd
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/showimage.php?file=./pictures/1.jpg
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/showimage.php?file=./pictures/4.jpg
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/product.php?pic=4
+Forms found: 2
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: ' OR '1'='1
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: <script>alert(1)</script>
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: ../../etc/passwd
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/showimage.php?file=./pictures/5.jpg
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/product.php?pic=5
+Forms found: 2
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: ' OR '1'='1
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: <script>alert(1)</script>
+[-] Not reflected: http://testphp.vulnweb.com/cart.php Payload: ../../etc/passwd
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/showimage.php?file=./pictures/7.jpg
+Forms found: 0
+
+Scanning: http://testphp.vulnweb.com/listproducts.php?artist=1
+Forms found: 1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ' OR '1'='1
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: <script>alert(1)</script>
+[!] Vulnerable: http://testphp.vulnweb.com/search.php?test=query Payload: ../../etc/passwd
+
+Scanning: http://testphp.vulnweb.com/listproducts.php?artist=2
+Forms found: 0
